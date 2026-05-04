@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>テトリス</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="game-area">
+      <div id="side-left">
+        <div class="panel">
+          <div class="panel-label">NEXT</div>
+          <canvas id="next-canvas"></canvas>
+        </div>
+      </div>
+
+      <div id="field-wrap">
+        <canvas id="field-canvas"></canvas>
+        <div id="overlay" class="hidden">
+          <div id="overlay-text">PRESS START</div>
+          <button id="start-btn">START</button>
+        </div>
+      </div>
+
+      <div id="side-right">
+        <div class="panel">
+          <div class="panel-label">SCORE</div>
+          <div id="score" class="panel-value">0</div>
+        </div>
+        <div class="panel">
+          <div class="panel-label">LEVEL</div>
+          <div id="level" class="panel-value">1</div>
+        </div>
+        <div class="panel">
+          <div class="panel-label">LINES</div>
+          <div id="lines" class="panel-value">0</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="controls">
+      <button class="ctrl-btn" data-action="left">←</button>
+      <button class="ctrl-btn" data-action="down">↓</button>
+      <button class="ctrl-btn" data-action="right">→</button>
+      <button class="ctrl-btn" data-action="rotate">⟳</button>
+      <button class="ctrl-btn ctrl-wide" data-action="hard">DROP</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
